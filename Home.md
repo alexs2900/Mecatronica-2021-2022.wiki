@@ -34,3 +34,5 @@ Si solo se pone un asterisco lo resalta en *cursiva*
 Vamos a **resaltar** un texto
 
 ![](https://logos-marcas.com/wp-content/uploads/2020/05/Universidad-Rey-Juan-Carlos-logotipo.png)
+
+Hoy vamos a usar el programa [Inkscape](https://inkscape.org/es/)
