@@ -45,3 +45,8 @@ Instrucciones
      Instrucción 1
      Instrucción 2
 ```
+
+```python
+def hola(a):
+   print("Hola")
+```
