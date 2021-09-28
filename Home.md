@@ -35,4 +35,13 @@ Vamos a **resaltar** un texto
 
 ![](https://logos-marcas.com/wp-content/uploads/2020/05/Universidad-Rey-Juan-Carlos-logotipo.png)
 
+
 Hoy vamos a usar el programa [Inkscape](https://inkscape.org/es/)
+
+
+```
+Esto si que tiene espacios     hola
+Instrucciones
+     Instrucción 1
+     Instrucción 2
+```
