@@ -17,3 +17,13 @@ También saltas de línea si dejas dos espacios en blanco al final
 Esto estará en otra línea
 
 Al principio    hay          muchos espacios           y            entre las         palabras         también
+
+Lista de tareas a realizar
+* Tarea 1
+* Tarea 2
+* Tarea 3
+
+Esta es una lista enumerada
+1. Esto es el punto 1
+2. Esto el punto 2
+3. Esto el punto 3
