@@ -30,3 +30,6 @@ Esta es una lista enumerada
 
 Esta **palabra** estará en negrita porque se considera **importante**  
 Si solo se pone un asterisco lo resalta en *cursiva*
+
+Vamos a **resaltar** un texto
+
