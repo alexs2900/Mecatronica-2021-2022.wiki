@@ -28,5 +28,5 @@ Esta es una lista enumerada
 2. Esto el punto 2
 3. Esto el punto 3
 
-Esta **palabra** estará en negrita porque se considera **importante**
+Esta **palabra** estará en negrita porque se considera **importante**  
 Si solo se pone un asterisco lo resalta en *cursiva*
