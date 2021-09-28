@@ -15,3 +15,5 @@ Esto si que es un salto de línea...
 
 También saltas de línea si dejas dos espacios en blanco al final  
 Esto estará en otra línea
+
+Al principio    hay          muchos espacios           y            entre las         palabras         también
